@@ -1,0 +1,42 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python test cache
+.pytest_cache/
+
+# Node dependencies (if applicable)
+node_modules/
+
+# Dataset (uncomment only if you have a large dataset folder)
+# dataset/
+# datasets/
